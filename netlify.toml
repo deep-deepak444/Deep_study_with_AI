@@ -1,0 +1,6 @@
+# File: netlify.toml
+
+# Edge Functions के लिए यह कॉन्फ़िगरेशन जरूरी है।
+# यह Netlify को बताता है कि edge-functions फोल्डर कहाँ है।
+[edge_functions]
+  directory = "netlify/edge-functions/"
